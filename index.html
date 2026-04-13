@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>色合わせ落ちものゲーム</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>色合わせ落ちものゲーム</h1>
+    <div class="panel">
+        <div>
+            <canvas id="game-canvas" width="360" height="450"></canvas>
+            <div class="button-controls">
+                <button id="btn-left"><-</button>
+                <button id="btn-rotate">回転</button>
+                <button id="btn-right">-></button>
+            </div>
+        </div>
+        <div class="scoreboard">
+            <div>スコア： <span id="score">0</span></div>
+            <div>消去数： <span id="cleared">0</span></div>
+        </div>
+    </div>
+    <div id="message"></div>
+</body>
+<script type="module" src="https://pyscript.net/releases/2025.8.1/core.js"></script>
+<!-- <script type="mpy" src="utils.py"></script> -->
+<script type="mpy" src="main.py"></script>
+<!-- <script type="mpy" src="draw.py"></script> -->
+<!-- <script type="mpy" src="click.py"></script> -->
+</html>
